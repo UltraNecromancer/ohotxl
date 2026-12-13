@@ -1,0 +1,63 @@
+{
+  "name": "trade-republic-importer-addon",
+  "version": "1.4.1",
+  "description": "Import Trade Republic CSV exports into Wealthfolio",
+  "type": "module",
+  "main": "dist/addon.js",
+  "author": "blastik",
+  "license": "MIT",
+  "homepage": "https://github.com/blastik/trade-republic-importer-addon",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/blastik/trade-republic-importer-addon.git"
+  },
+  "keywords": [
+    "wealthfolio",
+    "addon",
+    "trade-republic",
+    "importer",
+    "csv"
+  ],
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite build --watch",
+    "dev:server": "wealthfolio dev",
+    "clean": "rm -rf dist",
+    "bundle": "pnpm build && zip dist/trade-republic-importer-addon.zip manifest.json dist/addon.js README.md",
+    "lint": "tsc --noEmit",
+    "type-check": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "papaparse": "^5.7.1"
+  },
+  "peerDependencies": {
+    "@wealthfolio/addon-sdk": "^3.9.0",
+    "@wealthfolio/ui": "^3.9.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^24.19.4",
+    "@types/papaparse": "^5.5.2",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "@wealthfolio/addon-dev-tools": "^3.13.1",
+    "@wealthfolio/addon-sdk": "^3.13.1",
+    "@wealthfolio/ui": "^3.13.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.3",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  },
+  "files": [
+    "dist/",
+    "manifest.json",
+    "README.md"
+  ]
+}
